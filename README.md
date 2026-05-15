@@ -25,9 +25,10 @@
 
 <img align="right" alt="coding" width="320" src="https://media.giphy.com/media/f3iwJFOVOwuy7K6FFw/giphy.gif"/>
 
-
+```js
 const HariPrakash = {
     code: ["JavaScript", "Python", "SQL"],
+
     technologies: {
         frontend: ["React", "Tailwind CSS"],
         backend: ["Node.js", "Express.js"],
@@ -35,9 +36,22 @@ const HariPrakash = {
         cloud: ["AWS"],
         analytics: ["Power BI", "Excel", "Data Visualization"]
     },
+
     currentFocus: "Building scalable full-stack applications",
 };
+```
 
+### 🌟 What I'm Doing
+
+- 🔥 Building a modern **LMS Platform**
+- ☁️ Learning **AWS & Cloud Deployment**
+- 📊 Skilled in **Data Analytics & Visualization**
+- 🎨 Love crafting modern UI/UX
+- ⚡ Passionate about Full Stack Development
+
+<br/>
+
+---
 
 * 🔥 Building a modern **LMS Platform**
 * ☁️ Learning **AWS & Cloud Deployment**
